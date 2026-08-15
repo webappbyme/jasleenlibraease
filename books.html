@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LibraEase – Book Catalogue</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-book-open"></i>
+                    <span>LibraEase</span>
+                </a>
+            </div>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="books.html" class="active">Books</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner" style="background-image: linear-gradient(rgba(26,42,74,0.6), rgba(26,42,74,0.6)), url('https://picsum.photos/seed/catalogue/1200/300');">
+            <div class="container">
+                <h1>Book Catalogue</h1>
+                <p>Search, filter, and discover your next great read.</p>
+            </div>
+        </section>
+
+        <section class="catalogue-tools">
+            <div class="container">
+                <div class="search-filter">
+                    <div class="search-bar">
+                        <input type="text" id="bookSearch" placeholder="Search by title, author..." aria-label="Search books" />
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="filter-bar">
+                        <label for="categoryFilter">Category:</label>
+                        <select id="categoryFilter" aria-label="Filter by category">
+                            <option value="all">All Categories</option>
+                            <option value="Fiction">Fiction</option>
+                            <option value="Science">Science</option>
+                            <option value="Technology">Technology</option>
+                            <option value="Business">Business</option>
+                            <option value="History">History</option>
+                            <option value="Literature">Literature</option>
+                            <option value="Self Development">Self Development</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="book-catalogue" id="bookCatalogue">
+                    <!-- Books will be rendered by JavaScript -->
+                    <div class="no-books" style="display: none;">No books match your search.</div>
+                </div>
+                <p class="catalogue-info">Browse our collection of thousands of books across multiple genres. Use the search and filter to find what you need.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    <span>LibraEase</span>
+                </div>
+                <p>Library Management System</p>
+                <p class="footer-student">© 2026 Jasleen Kaur | Student ID: 20038027</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-envelope"></i> info@libraease.edu</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 234-5678</p>
+                <p><i class="fas fa-clock"></i> Mon–Fri: 8am – 8pm</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Jasleen Kaur | Student ID: 20038027 — All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

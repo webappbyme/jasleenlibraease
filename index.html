@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LibraEase – Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-book-open"></i>
+                    <span>LibraEase</span>
+                </a>
+            </div>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="background-image: linear-gradient(rgba(26, 42, 74, 0.7), rgba(26, 42, 74, 0.7)), url('https://picsum.photos/seed/library/1600/700');">
+            <div class="container hero-content">
+                <h1>Discover. Borrow. Read.</h1>
+                <p>
+                    LibraEase is a modern Library Management System designed to make
+                    borrowing and returning books simple, fast, and enjoyable for every reader.
+                </p>
+                <div class="hero-buttons">
+                    <a href="books.html" class="btn btn-primary">Explore Books</a>
+                    <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2>Quick Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-search"></i>
+                        <h3>Easy Search</h3>
+                        <p>Find any book instantly with our powerful search and filter tools.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h3>Simple Borrowing</h3>
+                        <p>Borrow books in just a few clicks and track your loans easily.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Return Reminders</h3>
+                        <p>Get timely notifications so you never miss a due date again.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Community</h3>
+                        <p>Join a thriving community of readers and knowledge seekers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-books">
+            <div class="container">
+                <h2>Popular Categories</h2>
+                <div class="books-grid">
+                    <div class="book-card">
+                        <img src="fiction.jpg" alt="Fiction books" />
+                        <h3>Fiction</h3>
+                        <p>Explore imaginative worlds and compelling stories.</p>
+                        <a href="books.html?category=Fiction" class="btn btn-outline">Browse</a>
+                    </div>
+                    <div class="book-card">
+                        <img src="science.jpg" alt="Science books" />
+                        <h3>Science</h3>
+                        <p>Dive into the wonders of physics, biology, and more.</p>
+                        <a href="books.html?category=Science" class="btn btn-outline">Browse</a>
+                    </div>
+                    <div class="book-card">
+                        <img src="tech.jpg" alt="Technology books" />
+                        <h3>Technology</h3>
+                        <p>Stay ahead with the latest in tech and innovation.</p>
+                        <a href="books.html?category=Technology" class="btn btn-outline">Browse</a>
+                    </div>
+                    <div class="book-card">
+                        <img src="bussiness.jpg" alt="Business books" />
+                        <h3>Business</h3>
+                        <p>Learn strategies, leadership, and entrepreneurial skills.</p>
+                        <a href="books.html?category=Business" class="btn btn-outline">Browse</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose">
+            <div class="container">
+                <div class="why-content">
+                    <div class="why-text">
+                        <h2>Why Choose LibraEase?</h2>
+                        <p>
+                            We believe that everyone deserves easy access to knowledge.
+                            LibraEase combines a user-friendly interface with powerful management
+                            tools to create the best library experience for students, educators,
+                            and lifelong learners.
+                        </p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Intuitive and clean interface</li>
+                            <li><i class="fas fa-check-circle"></i> Real-time book availability</li>
+                            <li><i class="fas fa-check-circle"></i> Secure membership management</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 digital resource access</li>
+                        </ul>
+                    </div>
+                    <div class="why-image">
+                        <img src="libra.jpg" alt="Modern library interior" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    <span>LibraEase</span>
+                </div>
+                <p>Library Management System</p>
+                <p class="footer-student">© 2026 Jasleen Kaur | Student ID: 20038027</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-envelope"></i> info@libraease.edu</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 234-5678</p>
+                <p><i class="fas fa-clock"></i> Mon–Fri: 8am – 8pm</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Jasleen Kaur | Student ID: 20038027 — All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
